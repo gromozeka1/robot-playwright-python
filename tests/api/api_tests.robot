@@ -16,6 +16,7 @@ Metadata          Component    REST API
 *** Test Cases ***
 Get Existing Post
     [Documentation]    Retrieves post 1 and verifies a successful response with the expected ID.
+    [Tags]    smoke
     ${response}=    Get Post    jsonplaceholder    1
     Should Have Status    ${response}    200
     Should Have JSON Field    ${response}    id    1

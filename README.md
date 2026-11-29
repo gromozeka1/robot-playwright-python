@@ -220,6 +220,11 @@ screenshots are stored under `results/browser/browser/traces/` and
 `results/browser/browser/screenshot/`. Pull-request workflows publish separate API, UI, and Browser
 diagnostic artifacts.
 
+## Scheduled Smoke Tests
+
+GitHub Actions runs the `smoke` tag daily at 06:00 UTC and also supports manual dispatch.
+Smoke coverage includes the valid UI login and stable public API contract checks.
+
 Pull requests show a concise validation summary for Robocop, dry-run, API tests, and UI tests in the
 GitHub Actions job summary. Detailed HTML/XML reports remain available as workflow artifacts.
 
