@@ -181,7 +181,7 @@ Acceptance:
 
 ## Priority 5: CI and Reporting
 
-### 11. Add CI workflows
+### 11. Add CI workflows — in progress
 
 Create a workflow that:
 
