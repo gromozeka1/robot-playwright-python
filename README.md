@@ -13,7 +13,7 @@ The suite uses the public demo sites:
 - API: <https://jsonplaceholder.typicode.com>
 - Bearer authentication: <https://httpbin.org>
 
-The project currently resolves 17 tests: 12 API tests and 5 UI tests.
+The project currently resolves 18 tests: 13 API tests and 5 UI tests.
 
 ## Prerequisites
 

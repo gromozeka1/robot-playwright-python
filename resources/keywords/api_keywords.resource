@@ -119,8 +119,8 @@ Should Have Status
 
 Should Have JSON Field
     [Documentation]    Fails unless a JSON field equals the expected value.
-    [Arguments]    ${response}    ${field_path}    ${expected_value}
-    VAR    ${value}=    ${response.json()}${field_path}
+    [Arguments]    ${response}    ${field_name}    ${expected_value}
+    VAR    ${value}=    ${response.json()}[${field_name}]
     Should Be Equal As Strings    ${value}    ${expected_value}
 
 Should Complete Within

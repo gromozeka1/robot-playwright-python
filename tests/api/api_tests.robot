@@ -17,13 +17,22 @@ Metadata          Component    REST API
 Get Existing Post
     [Documentation]    Retrieves post 1 and verifies a successful response with the expected ID.
     ${response}=    Get Post    jsonplaceholder    1
-    Should Be Equal As Integers    ${response.status_code}    200
-    Should Be Equal As Integers    ${response.json()}[id]    1
+    Should Have Status    ${response}    200
+    Should Have JSON Field    ${response}    id    1
 
 Get Non Existing Post
     [Documentation]    Requests a missing post and verifies the 404 response.
     ${response}=    Get Post    jsonplaceholder    9999    expected_status=404
-    Should Be Equal As Integers    ${response.status_code}    404
+    Should Have Status    ${response}    404
+
+Request Unsupported API Route
+    [Documentation]    Requests an unsupported route and verifies the 404 response contract.
+    [Tags]    negative
+    ${response}=    Send GET Request
+    ...    jsonplaceholder
+    ...    /unsupported-route
+    ...    expected_status=404
+    Should Have Status    ${response}    404
 
 Create Post
     [Documentation]    Creates a post and validates status and core response fields.
@@ -31,9 +40,9 @@ Create Post
 
     ${response}=    Create Post    jsonplaceholder    ${CREATE_POST_PAYLOAD}
 
-    Should Be Equal As Integers    ${response.status_code}    201
-    Should Be Equal    ${response.json()}[title]    Robot Framework Test
-    Should Be Equal As Integers    ${response.json()}[userId]    1
+    Should Have Status    ${response}    201
+    Should Have JSON Field    ${response}    title    Robot Framework Test
+    Should Have JSON Field    ${response}    userId    1
 
 Update Post
     [Documentation]    Updates post 1 and validates the updated response fields.
@@ -43,23 +52,23 @@ Update Post
     ...    jsonplaceholder
     ...    1
     ...    ${UPDATE_POST_PAYLOAD}
-    Should Be Equal As Integers    ${response.status_code}    200
-    Should Be Equal    ${response.json()}[title]    Updated Robot Framework Test
-    Should Be Equal As Integers    ${response.json()}[id]    1
+    Should Have Status    ${response}    200
+    Should Have JSON Field    ${response}    title    Updated Robot Framework Test
+    Should Have JSON Field    ${response}    id    1
 
 Delete Post
     [Documentation]    Deletes post 1 and verifies a successful response.
     [Tags]    crud
     ${response}=    Delete Post    jsonplaceholder    1
-    Should Be Equal As Integers    ${response.status_code}    200
+    Should Have Status    ${response}    200
 
 Get Posts By User
     [Documentation]    Retrieves ten posts for user 1 and validates response headers and data.
     [Tags]    regression
     ${response}=    Get Posts By User    jsonplaceholder    1
 
-    Should Be Equal As Integers    ${response.status_code}    200
-    Should Contain    ${response.headers}[Content-Type]    application/json
+    Should Have Status    ${response}    200
+    Should Have Header    ${response}    Content-Type    application/json
 
     VAR    ${posts}=    ${response.json()}
     Length Should Be    ${posts}    10
@@ -76,7 +85,7 @@ Validate Post Response Schema
     ...    jsonplaceholder
     ...    1
 
-    Should Be Equal As Integers    ${response.status_code}    200
+    Should Have Status    ${response}    200
 
     Validate Json Schema
     ...    ${response.json()}

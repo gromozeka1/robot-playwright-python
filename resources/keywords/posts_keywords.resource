@@ -32,9 +32,10 @@ Create Post And Validate Response
 
     ${response}=    Create Post    jsonplaceholder    ${payload}
 
-    Should Be Equal As Integers    ${response.status_code}    201
-    Should Be Equal    ${response.json()}[title]    ${payload}[title]
-    Should Be Equal As Integers    ${response.json()}[userId]    ${payload}[userId]
+    Should Have Status    ${response}    201
+    Should Have JSON Field    ${response}    title    ${payload}[title]
+    Should Have JSON Field    ${response}    userId    ${payload}[userId]
+    Should Complete Within    ${response}    ${API_TIMEOUT}
 
 Update Post
     [Documentation]    Updates a post with the supplied payload and returns the response.
