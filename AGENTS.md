@@ -57,6 +57,9 @@ Repository-local skills in `.agents/skills/` provide focused workflows:
 - `robot-framework-workflow`: discovery, linting, execution, and result handling
 - `robot-ui-testing`: Browser library architecture and UI test authoring
 - `robot-api-testing`: RequestsLibrary architecture and API test authoring
+- `playwright-cli`: interactive Browser exploration, tracing, snapshots, and artifact capture
+- `python-validation`: project virtual-environment and Pylance-grounded Python validation
+- `github-pr-workflow`: branch, pull-request, required-check, merge, and sync workflows
 
 ## Validation
 
