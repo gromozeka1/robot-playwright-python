@@ -8,10 +8,4 @@ threshold = "I"
 
 # Temporary baseline for modernization and documentation work tracked in PLAN.md.
 # Remove each rule as the corresponding plan item is completed.
-ignore = [
-    "DEPR05",
-    "DEPR06",
-    "VAR02",
-    "LEN09",
-    "TAG05",
-]
+ignore = []

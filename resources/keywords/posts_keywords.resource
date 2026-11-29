@@ -61,7 +61,7 @@ Get Posts By User
     [Documentation]    Retrieves posts filtered by user ID.
     [Arguments]    ${alias}    ${user_id}
 
-    ${params}=    Create Dictionary    userId=${user_id}
+    VAR    &{params}=    userId=${user_id}
 
     ${response}=    Send GET Request
     ...    ${alias}

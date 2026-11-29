@@ -1,6 +1,3 @@
-*** Comments ***
-
-
 *** Settings ***
 Documentation    Login workflows and assertions built from page-level keywords.
 Resource    ../common/browser.resource
