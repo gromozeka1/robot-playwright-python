@@ -13,6 +13,7 @@ Metadata          Component    Authentication
 *** Test Cases ***
 Request With Bearer Token
     [Documentation]    Sends a bearer token and verifies authenticated response fields.
+    [Tags]    smoke
     ${response}=    Request With Bearer Token
     ...    httpbin
     ...    ${API_TOKEN}
