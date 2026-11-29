@@ -7,18 +7,7 @@ the completed setup, lint, documentation, data-driven testing, Browser, API, CI,
 
 ## Improvement Backlog
 
-### 1. Add pull-request result summaries
-
-- Summarize Robocop, dry-run, API, and UI outcomes in the workflow summary.
-- Publish concise pass/fail counts in addition to raw HTML/XML artifacts.
-- Preserve suite-specific report directories.
-
-Acceptance:
-
-- Pull-request reviewers can triage a workflow failure without downloading every artifact.
-- A successful run clearly reports 17 tests or the current suite total.
-
-### 2. Add failure diagnostics by platform
+### 1. Add failure diagnostics by platform
 
 - Capture Browser traces and screenshots on failure.
 - Upload Playwright logs and Robot Framework reports in separate artifacts.
@@ -29,7 +18,7 @@ Acceptance:
 - A failed UI test includes enough evidence to diagnose the failure.
 - Artifact names identify API, UI, logs, and screenshots clearly.
 
-### 3. Strengthen API contract coverage
+### 2. Strengthen API contract coverage
 
 - Use reusable status, JSON field, header, elapsed-time, and JSON Schema assertion keywords in suites.
 - Add explicit negative cases for malformed payloads and unsupported routes.
@@ -40,7 +29,7 @@ Acceptance:
 - API suites demonstrate positive and negative contract behavior.
 - Reusable assertions are used by multiple suites.
 
-### 4. Strengthen browser isolation and accessibility
+### 3. Strengthen browser isolation and accessibility
 
 - Verify each UI test starts from a clean page state.
 - Prefer role and stable attribute locators.
@@ -52,7 +41,7 @@ Acceptance:
 - UI tests do not depend on execution order or leftover browser state.
 - Failed UI tests produce readable, stable diagnostics.
 
-### 5. Add a scheduled smoke run
+### 4. Add a scheduled smoke run
 
 - Schedule a smoke-profile run in GitHub Actions.
 - Run only stable smoke tests.
