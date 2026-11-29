@@ -48,7 +48,7 @@ Acceptance:
 - CI profile uses headless Browser mode.
 - Output paths are deterministic and isolated.
 
-### 2. Complete `.gitignore`
+### 2. Complete `.gitignore` — completed
 
 Ignore:
 
@@ -64,7 +64,7 @@ Acceptance:
 - `git status --short` does not show virtual environments, caches, or generated reports.
 - Documentation examples do not require committing generated output.
 
-### 3. Establish lint and dry-run commands
+### 3. Establish lint and dry-run commands — completed
 
 - Add a Robocop configuration that enables documentation checks for public demo resources.
 - Add baseline suppression only for intentionally excluded third-party-style rules.
