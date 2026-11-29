@@ -159,6 +159,9 @@ Browser variables default to visible mode (`HEADLESS=false`). Set `HEADLESS=true
 - Filtering posts by user
 - Validating responses against [resources/schemas/post.schema.json](resources/schemas/post.schema.json)
 
+[tests/api/api_data_driven_tests.robot](tests/api/api_data_driven_tests.robot) demonstrates template-based
+API tests by creating posts from dictionary payloads in [variables/test_data.py](variables/test_data.py).
+
 [tests/api/authentication_tests.robot](tests/api/authentication_tests.robot) covers bearer-token requests with and without a token.
 
 ### UI Tests

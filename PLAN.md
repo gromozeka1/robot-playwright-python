@@ -109,7 +109,7 @@ Acceptance:
 - The API suite contains no unused variables.
 - Suite output is consistently tagged.
 
-### 6. Improve data-driven demonstrations
+### 6. Improve data-driven demonstrations — completed
 
 - Introduce one clear template-based suite for UI data.
 - Add API cases for successful and negative CRUD responses.
