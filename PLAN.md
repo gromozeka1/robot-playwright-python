@@ -95,7 +95,7 @@ Acceptance:
 - Documentation checks no longer report missing suite, test, resource, or keyword documentation.
 - `robot --dryrun` and documentation output remain valid.
 
-### 5. Modernize variables and syntax
+### 5. Modernize variables and syntax — completed
 
 - Replace `Set Variable` with `${variable} =    VAR    value`.
 - Replace `Create Dictionary` with `&{dict} =    VAR    key=value` where appropriate.

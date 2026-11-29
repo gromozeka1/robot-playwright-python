@@ -8,7 +8,7 @@ Create Bearer Token Headers
     [Documentation]    Builds Authorization and Accept headers for a bearer token.
     [Arguments]    ${token}
 
-    ${headers}=    Create Dictionary
+    VAR    &{headers}=
     ...    Authorization=Bearer ${token}
     ...    Accept=application/json
 
