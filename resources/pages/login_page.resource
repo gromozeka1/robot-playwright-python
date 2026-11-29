@@ -1,6 +1,5 @@
 *** Settings ***
 Documentation    Page locators and direct interactions for the login page.
-Library    Browser
 
 
 *** Variables ***
