@@ -37,13 +37,13 @@ Acceptance:
 
 Acceptance:
 
-- A failed UI test includes enough evidence to reproduce or diagnose the failure.
+- A failed UI test includes enough evidence to diagnose the failure.
 - Artifact names identify API, UI, logs, and screenshots clearly.
 
 ### 4. Strengthen API contract coverage
 
 - Use reusable status, JSON field, header, elapsed-time, and JSON Schema assertion keywords in suites.
-- Add explicit negative response cases for malformed payloads and unsupported routes.
+- Add explicit negative cases for malformed payloads and unsupported routes.
 - Centralize response assertions so tests describe behavior instead of repeating low-level checks.
 
 Acceptance:
