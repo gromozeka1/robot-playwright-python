@@ -1,9 +1,11 @@
 *** Settings ***
+Documentation    Generic RequestsLibrary session and HTTP request helpers.
 Library    RequestsLibrary
 
 
 *** Keywords ***
 Send GET Request
+    [Documentation]    Sends a GET request and returns the response. Headers and parameters are optional.
     [Arguments]    ${alias}    ${endpoint}    ${headers}=${None}    ${params}=${None}    ${expected_status}=any
 
     IF    $headers is None and $params is None
@@ -32,6 +34,7 @@ Send GET Request
     RETURN    ${response}
 
 Send POST Request
+    [Documentation]    Sends a JSON POST request and returns the response.
     [Arguments]    ${alias}    ${endpoint}    ${body}    ${headers}=${None}
 
     IF    $headers is None
@@ -50,6 +53,7 @@ Send POST Request
     RETURN    ${response}
 
 Send PUT Request
+    [Documentation]    Sends a JSON PUT request and returns the response.
     [Arguments]    ${alias}    ${endpoint}    ${body}    ${headers}=${None}
 
     IF    $headers is None
@@ -68,6 +72,7 @@ Send PUT Request
     RETURN    ${response}
 
 Send DELETE Request
+    [Documentation]    Sends a DELETE request and returns the response.
     [Arguments]    ${alias}    ${endpoint}    ${headers}=${None}
 
     IF    $headers is None
@@ -84,6 +89,7 @@ Send DELETE Request
     RETURN    ${response}
 
 Create API Session
+    [Documentation]    Creates a named RequestsLibrary session for a base URL.
     [Arguments]    ${alias}    ${base_url}
 
     Create Session
@@ -91,4 +97,5 @@ Create API Session
     ...    ${base_url}
 
 Delete API Session
+    [Documentation]    Deletes all active RequestsLibrary sessions.
     Delete All Sessions
