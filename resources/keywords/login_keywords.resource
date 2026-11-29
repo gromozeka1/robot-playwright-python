@@ -21,11 +21,18 @@ Verify Unsuccessful Login
     [Documentation]    Verifies the standard invalid-username flash message.
     ${message}=    Get Login Message
     Should Contain    ${message}    Your username is invalid!
+    Verify Login Page
+
+Verify Login Page
+    [Documentation]    Verifies URL and username field state for a clean login page.
+    ${url}=    Get Url
+    Should Contain    ${url}    /login
+    ${username_type}=    Get Attribute    ${USERNAME_INPUT}    type
+    Should Be Equal    ${username_type}    text
 
 Verify Successful Logout
     [Documentation]    Verifies navigation back to the login page after logout.
-    ${url}=    Get Url
-    Should Contain    ${url}    /login
+    Verify Login Page
 
 Login Should Show Error
     [Documentation]    Performs login and verifies the supplied expected error message.
