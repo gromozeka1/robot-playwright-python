@@ -3,8 +3,8 @@ Documentation    Page locators and direct interactions for the login page.
 
 
 *** Variables ***
-${USERNAME_INPUT}    css=#username
-${PASSWORD_INPUT}    css=#password
+${USERNAME_INPUT}    role=textbox[name="Username"]
+${PASSWORD_INPUT}    role=textbox[name="Password"]
 ${LOGIN_BUTTON}      css=button[type="submit"]
 ${FLASH_MESSAGE}     css=#flash
 ${LOGOUT_BUTTON}     role=link[name="Logout"]

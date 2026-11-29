@@ -7,19 +7,7 @@ the completed setup, lint, documentation, data-driven testing, Browser, API, CI,
 
 ## Improvement Backlog
 
-### 1. Strengthen browser isolation and accessibility
-
-- Verify each UI test starts from a clean page state.
-- Prefer role and stable attribute locators.
-- Add assertions for logout/session invalidation and browser navigation state.
-- Exercise keyboard-visible or accessibility-oriented interactions where applicable.
-
-Acceptance:
-
-- UI tests do not depend on execution order or leftover browser state.
-- Failed UI tests produce readable, stable diagnostics.
-
-### 2. Add a scheduled smoke run
+### 1. Add a scheduled smoke run
 
 - Schedule a smoke-profile run in GitHub Actions.
 - Run only stable smoke tests.
