@@ -7,18 +7,7 @@ the completed setup, lint, documentation, data-driven testing, Browser, API, CI,
 
 ## Improvement Backlog
 
-### 1. Add a license and security policy
-
-- Add a license appropriate for the public demo.
-- Add `SECURITY.md` with a private vulnerability-reporting process.
-- Confirm repository support and community health files match the published license.
-
-Acceptance:
-
-- The repository clearly states reuse and contribution terms.
-- Security reports have a documented destination.
-
-### 2. Add pull-request result summaries
+### 1. Add pull-request result summaries
 
 - Summarize Robocop, dry-run, API, and UI outcomes in the workflow summary.
 - Publish concise pass/fail counts in addition to raw HTML/XML artifacts.
@@ -29,7 +18,7 @@ Acceptance:
 - Pull-request reviewers can triage a workflow failure without downloading every artifact.
 - A successful run clearly reports 17 tests or the current suite total.
 
-### 3. Add failure diagnostics by platform
+### 2. Add failure diagnostics by platform
 
 - Capture Browser traces and screenshots on failure.
 - Upload Playwright logs and Robot Framework reports in separate artifacts.
@@ -40,7 +29,7 @@ Acceptance:
 - A failed UI test includes enough evidence to diagnose the failure.
 - Artifact names identify API, UI, logs, and screenshots clearly.
 
-### 4. Strengthen API contract coverage
+### 3. Strengthen API contract coverage
 
 - Use reusable status, JSON field, header, elapsed-time, and JSON Schema assertion keywords in suites.
 - Add explicit negative cases for malformed payloads and unsupported routes.
@@ -51,7 +40,7 @@ Acceptance:
 - API suites demonstrate positive and negative contract behavior.
 - Reusable assertions are used by multiple suites.
 
-### 5. Strengthen browser isolation and accessibility
+### 4. Strengthen browser isolation and accessibility
 
 - Verify each UI test starts from a clean page state.
 - Prefer role and stable attribute locators.
@@ -63,7 +52,7 @@ Acceptance:
 - UI tests do not depend on execution order or leftover browser state.
 - Failed UI tests produce readable, stable diagnostics.
 
-### 6. Add a scheduled smoke run
+### 5. Add a scheduled smoke run
 
 - Schedule a smoke-profile run in GitHub Actions.
 - Run only stable smoke tests.

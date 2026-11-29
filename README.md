@@ -212,3 +212,8 @@ Open a report in a browser, for example:
 ```powershell
 Start-Process .\results\report.html
 ```
+
+## License and Security
+
+- [MIT License](LICENSE)
+- [Security policy](SECURITY.md)
