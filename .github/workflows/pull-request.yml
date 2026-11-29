@@ -43,6 +43,8 @@ jobs:
           API_BASE_URL: https://jsonplaceholder.typicode.com
           AUTH_BASE_URL: https://httpbin.org
           API_TOKEN: test_access_token
+          API_TIMEOUT: "10"
+          API_MAX_RETRIES: "2"
         run: python -m robot --outputdir results/api tests/api
 
       - name: Run headless UI tests

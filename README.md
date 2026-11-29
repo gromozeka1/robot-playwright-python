@@ -129,6 +129,8 @@ API configuration is defined in [variables/api_config.py](variables/api_config.p
 | `API_BASE_URL` | `API_BASE_URL` | `https://jsonplaceholder.typicode.com` |
 | `AUTH_BASE_URL` | `AUTH_BASE_URL` | `https://httpbin.org` |
 | `API_TOKEN` | `API_TOKEN` | `test_access_token` |
+| `API_TIMEOUT` | `API_TIMEOUT` | `10` seconds |
+| `API_MAX_RETRIES` | `API_MAX_RETRIES` | `2` |
 
 PowerShell examples:
 

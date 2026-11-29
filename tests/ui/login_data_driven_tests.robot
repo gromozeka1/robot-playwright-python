@@ -6,6 +6,7 @@ Test Setup       Start Browser
 Test Teardown    Stop Browser
 Test Template    Login Should Show Error
 Test Tags         regression    negative
+Metadata          Component    Browser UI
 
 
 *** Test Cases ***

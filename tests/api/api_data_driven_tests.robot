@@ -9,6 +9,7 @@ Suite Setup       Create API Session    jsonplaceholder    ${API_BASE_URL}
 Suite Teardown    Delete API Session
 Test Template     Create Post And Validate Response
 Test Tags         api    crud    data-driven
+Metadata          Component    REST API
 
 
 *** Test Cases ***
