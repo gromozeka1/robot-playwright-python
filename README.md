@@ -213,6 +213,13 @@ Open a report in a browser, for example:
 Start-Process .\results\report.html
 ```
 
+## Failure Diagnostics
+
+UI suites enable Playwright tracing and capture failure screenshots automatically. Failed traces and
+screenshots are stored under `results/browser/browser/traces/` and
+`results/browser/browser/screenshot/`. Pull-request workflows publish separate API, UI, and Browser
+diagnostic artifacts.
+
 Pull requests show a concise validation summary for Robocop, dry-run, API tests, and UI tests in the
 GitHub Actions job summary. Detailed HTML/XML reports remain available as workflow artifacts.
 

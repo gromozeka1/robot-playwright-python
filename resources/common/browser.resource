@@ -1,6 +1,6 @@
 *** Settings ***
 Documentation    Shared Browser library setup and teardown for UI tests.
-Library      Browser
+Library      Browser    auto_delete_passed_tracing=True
 Variables    ../../variables/config.py
 
 
@@ -8,7 +8,9 @@ Variables    ../../variables/config.py
 Start Browser
     [Documentation]    Opens the configured browser and navigates to the login page.
     New Browser    ${BROWSER}    headless=${HEADLESS}
-    New Context    viewport={'width': 1280, 'height': 720}
+    New Context
+    ...    viewport={'width': 1280, 'height': 720}
+    ...    tracing=True
     New Page    ${BASE_URL}/login
 
 Stop Browser

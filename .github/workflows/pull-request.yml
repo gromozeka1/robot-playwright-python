@@ -66,23 +66,31 @@ jobs:
           UI_OUTCOME: ${{ steps.ui-tests.outcome }}
         run: python .github/scripts/robot_summary.py
 
-      - name: Upload Robot Framework reports
+      - name: Upload API Robot Framework reports
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: robot-framework-results
+          name: robot-api-results
           path: |
-            results/
+            results/api/
           if-no-files-found: warn
 
-      - name: Upload Browser logs
+      - name: Upload UI Robot Framework reports
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: browser-logs
+          name: robot-ui-results
+          path: |
+            results/browser/
+          if-no-files-found: warn
+
+      - name: Upload Browser diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: browser-diagnostics
           path: |
             playwright-log.txt
-            browser-traces/
-            traces/
-            screenshots/
+            results/browser/browser/traces/
+            results/browser/browser/screenshot/
           if-no-files-found: warn
