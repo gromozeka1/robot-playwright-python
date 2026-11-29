@@ -17,7 +17,7 @@ Request With Bearer Token
     ...    httpbin
     ...    ${API_TOKEN}
 
-    Should Be Equal As Integers    ${response.status_code}    200
+    Should Have Status    ${response}    200
 
     VAR    ${body}=    ${response.json()}
     Should Be Equal    ${body}[authenticated]    ${True}
@@ -28,4 +28,4 @@ Request Without Bearer Token
     ${response}=    Request Without Bearer Token
     ...    httpbin
 
-    Should Be Equal As Integers    ${response.status_code}    401
+    Should Have Status    ${response}    401

@@ -7,18 +7,7 @@ the completed setup, lint, documentation, data-driven testing, Browser, API, CI,
 
 ## Improvement Backlog
 
-### 1. Strengthen API contract coverage
-
-- Use reusable status, JSON field, header, elapsed-time, and JSON Schema assertion keywords in suites.
-- Add explicit negative cases for malformed payloads and unsupported routes.
-- Centralize response assertions so tests describe behavior instead of repeating low-level checks.
-
-Acceptance:
-
-- API suites demonstrate positive and negative contract behavior.
-- Reusable assertions are used by multiple suites.
-
-### 2. Strengthen browser isolation and accessibility
+### 1. Strengthen browser isolation and accessibility
 
 - Verify each UI test starts from a clean page state.
 - Prefer role and stable attribute locators.
@@ -30,7 +19,7 @@ Acceptance:
 - UI tests do not depend on execution order or leftover browser state.
 - Failed UI tests produce readable, stable diagnostics.
 
-### 3. Add a scheduled smoke run
+### 2. Add a scheduled smoke run
 
 - Schedule a smoke-profile run in GitHub Actions.
 - Run only stable smoke tests.
