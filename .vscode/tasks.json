@@ -1,0 +1,64 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Robot: Dry Run",
+      "type": "shell",
+      "command": ".\\.venv\\Scripts\\python.exe",
+      "args": [
+        "-m",
+        "robot",
+        "--dryrun",
+        "--output",
+        "NONE",
+        "--report",
+        "NONE",
+        "--log",
+        "NONE",
+        "tests"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Robot: Lint",
+      "type": "shell",
+      "command": ".\\.venv\\Scripts\\python.exe",
+      "args": [
+        "-m",
+        "robocop",
+        "check",
+        "tests",
+        "resources"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Robot: Run API Tests",
+      "type": "shell",
+      "command": ".\\.venv\\Scripts\\python.exe",
+      "args": [
+        "-m",
+        "robot",
+        "--outputdir",
+        "results/api",
+        "tests/api"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Robot: Run UI Tests (Headless)",
+      "type": "shell",
+      "command": ".\\.venv\\Scripts\\python.exe",
+      "args": [
+        "-m",
+        "robot",
+        "--variable",
+        "HEADLESS:true",
+        "--outputdir",
+        "results/browser",
+        "tests/ui"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}

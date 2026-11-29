@@ -1,0 +1,21 @@
+[tool.robocop]
+target_version = "7"
+cache = true
+cache_dir = ".robocop_cache"
+
+[tool.robocop.lint]
+threshold = "I"
+
+# Temporary baseline for modernization and documentation work tracked in PLAN.md.
+# Remove each rule as the corresponding plan item is completed.
+ignore = [
+    "DOC01",
+    "DOC02",
+    "DOC03",
+    "DOC04",
+    "DEPR05",
+    "DEPR06",
+    "VAR02",
+    "LEN09",
+    "TAG05",
+]
