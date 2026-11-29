@@ -1,0 +1,7 @@
+robotframework
+robotframework-robocop
+robotframework-browser[bb]
+robotframework-requests
+jsonschema
+docutils
+markdown

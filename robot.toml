@@ -1,0 +1,25 @@
+paths = ["tests"]
+output-dir = "results"
+log-level = "INFO"
+python-path = ["."]
+
+[variables]
+BASE_URL = "https://the-internet.herokuapp.com"
+BROWSER = "chromium"
+HEADLESS = "false"
+API_BASE_URL = "https://jsonplaceholder.typicode.com"
+AUTH_BASE_URL = "https://httpbin.org"
+API_TOKEN = "test_access_token"
+
+[profiles.dev]
+output-dir = "results"
+variables = { BROWSER = "chromium", HEADLESS = "false" }
+
+[profiles.ci]
+output-dir = "results"
+log-level = "INFO"
+variables = { BROWSER = "chromium", HEADLESS = "true" }
+
+[profiles.smoke]
+inherits = ["dev"]
+includes = ["smoke"]
