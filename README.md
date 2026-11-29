@@ -213,6 +213,9 @@ Open a report in a browser, for example:
 Start-Process .\results\report.html
 ```
 
+Pull requests show a concise validation summary for Robocop, dry-run, API tests, and UI tests in the
+GitHub Actions job summary. Detailed HTML/XML reports remain available as workflow artifacts.
+
 ## License and Security
 
 - [MIT License](LICENSE)

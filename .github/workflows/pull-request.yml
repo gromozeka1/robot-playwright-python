@@ -33,12 +33,15 @@ jobs:
         run: python -m Browser.entry init
 
       - name: Run Robocop
+        id: robocop
         run: python -m robocop check tests resources
 
       - name: Run Robot Framework dry-run
+        id: dryrun
         run: python -m robot --dryrun --output NONE --report NONE --log NONE tests
 
       - name: Run API tests
+        id: api-tests
         env:
           API_BASE_URL: https://jsonplaceholder.typicode.com
           AUTH_BASE_URL: https://httpbin.org
@@ -48,10 +51,20 @@ jobs:
         run: python -m robot --outputdir results/api tests/api
 
       - name: Run headless UI tests
+        id: ui-tests
         env:
           BROWSER: chromium
           HEADLESS: "true"
         run: python -m robot --outputdir results/browser tests/ui
+
+      - name: Write pull-request summary
+        if: always()
+        env:
+          ROBOCOP_OUTCOME: ${{ steps.robocop.outcome }}
+          DRYRUN_OUTCOME: ${{ steps.dryrun.outcome }}
+          API_OUTCOME: ${{ steps.api-tests.outcome }}
+          UI_OUTCOME: ${{ steps.ui-tests.outcome }}
+        run: python .github/scripts/robot_summary.py
 
       - name: Upload Robot Framework reports
         if: always()
