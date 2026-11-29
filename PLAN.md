@@ -79,7 +79,7 @@ Acceptance:
 
 ## Priority 2: Demonstrate Modern Robot Framework Practices
 
-### 4. Add suite and resource documentation
+### 4. Add suite and resource documentation — completed
 
 Add `[Documentation]` to:
 
@@ -181,7 +181,7 @@ Acceptance:
 
 ## Priority 5: CI and Reporting
 
-### 11. Add CI workflows — in progress
+### 11. Add CI workflows — completed
 
 Create a workflow that:
 

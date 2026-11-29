@@ -1,9 +1,11 @@
 *** Settings ***
+Documentation    Post-specific REST API workflows.
 Resource    api_keywords.resource
 
 
 *** Keywords ***
 Get Post
+    [Documentation]    Retrieves a post by ID and allows an expected status override.
     [Arguments]    ${alias}    ${post_id}    ${expected_status}=any
 
     ${response}=    Send GET Request
@@ -14,6 +16,7 @@ Get Post
     RETURN    ${response}
 
 Create Post
+    [Documentation]    Creates a post from the supplied payload and returns the response.
     [Arguments]    ${alias}    ${body}
 
     ${response}=    Send POST Request
@@ -24,6 +27,7 @@ Create Post
     RETURN    ${response}
 
 Create Post And Validate Response
+    [Documentation]    Creates a post and validates status, title, and user ID.
     [Arguments]    ${payload}
 
     ${response}=    Create Post    jsonplaceholder    ${payload}
@@ -33,6 +37,7 @@ Create Post And Validate Response
     Should Be Equal As Integers    ${response.json()}[userId]    ${payload}[userId]
 
 Update Post
+    [Documentation]    Updates a post with the supplied payload and returns the response.
     [Arguments]    ${alias}    ${post_id}    ${body}
 
     ${response}=    Send PUT Request
@@ -43,6 +48,7 @@ Update Post
     RETURN    ${response}
 
 Delete Post
+    [Documentation]    Deletes a post by ID and returns the response.
     [Arguments]    ${alias}    ${post_id}
 
     ${response}=    Send DELETE Request
@@ -52,6 +58,7 @@ Delete Post
     RETURN    ${response}
 
 Get Posts By User
+    [Documentation]    Retrieves posts filtered by user ID.
     [Arguments]    ${alias}    ${user_id}
 
     ${params}=    Create Dictionary    userId=${user_id}
