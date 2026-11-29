@@ -29,10 +29,12 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install -r requirements.txt
 
+      - name: Install Playwright host dependencies
+        run: sudo npx --yes playwright install-deps
+
       - name: Initialize Playwright Browser library
         run: |
           python -m Browser.entry init
-          sudo npx --yes playwright install-deps
 
       - name: Run smoke tests
         env:
