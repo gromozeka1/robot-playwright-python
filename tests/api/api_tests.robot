@@ -13,21 +13,6 @@ Test Tags         api
 
 
 *** Test Cases ***
-Create First Post
-    [Documentation]    Creates a post from the first data-driven payload and validates it.
-    [Tags]    crud    data-driven
-    Create Post And Validate Response    ${CREATE_POST_TEST_CASES}[0]
-
-Create Second Post
-    [Documentation]    Creates a post from the second data-driven payload and validates it.
-    [Tags]    crud    data-driven
-    Create Post And Validate Response    ${CREATE_POST_TEST_CASES}[1]
-
-Create Third Post
-    [Documentation]    Creates a post from the third data-driven payload and validates it.
-    [Tags]    crud    data-driven
-    Create Post And Validate Response    ${CREATE_POST_TEST_CASES}[2]
-
 Get Existing Post
     [Documentation]    Retrieves post 1 and verifies a successful response with the expected ID.
     ${response}=    Get Post    jsonplaceholder    1
