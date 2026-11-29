@@ -107,6 +107,7 @@ Create API Session
     ...    ${alias}
     ...    ${base_url}
     ...    max_retries=${API_MAX_RETRIES}
+    ...    verify=${True}
 
 Delete API Session
     [Documentation]    Deletes all active RequestsLibrary sessions.
