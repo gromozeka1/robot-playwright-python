@@ -10,6 +10,7 @@ Variables         ../../variables/test_data.py
 Suite Setup       Create API Session    jsonplaceholder    ${API_BASE_URL}
 Suite Teardown    Delete API Session
 Test Tags         api
+Metadata          Component    REST API
 
 
 *** Test Cases ***

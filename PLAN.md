@@ -1,5 +1,10 @@
 # Improvement Plan
 
+## Status
+
+All planned improvement phases are complete. The implementation is covered by live API/UI validation,
+Robot Framework dry-run, Robocop, suite-specific reporting, and pull-request CI.
+
 ## Goal
 
 Turn this repository into a polished, reproducible demonstration of Robot Framework capabilities across browser automation, REST APIs, data-driven testing, reusable resources, custom Python libraries, and CI-friendly reporting.
@@ -123,7 +128,7 @@ Acceptance:
 
 ## Priority 3: Improve Browser Demonstration
 
-### 7. Expand browser lifecycle handling
+### 7. Expand browser lifecycle handling — completed
 
 - Initialize browser and page settings consistently.
 - Configure viewport and locale in shared setup.
@@ -137,7 +142,7 @@ Acceptance:
 - Failed tests produce screenshots/traces in the run output.
 - Browser setup and teardown remain independent of test implementation.
 
-### 8. Add robust UI assertions and test isolation
+### 8. Add robust UI assertions and test isolation — completed
 
 - Replace text-only success checks with locators and state-based assertions.
 - Test logout and session invalidation.
@@ -151,7 +156,7 @@ Acceptance:
 
 ## Priority 4: Improve API Demonstration
 
-### 9. Create reusable API assertions
+### 9. Create reusable API assertions — completed
 
 Add keywords for:
 
@@ -166,7 +171,7 @@ Acceptance:
 - Tests describe behavior rather than repeating low-level assertions.
 - API suite reuses the same response validation conventions.
 
-### 10. Make API setup realistic and resilient
+### 10. Make API setup realistic and resilient — completed
 
 - Add configurable timeouts and retry behavior.
 - Validate required headers and content types.
@@ -199,7 +204,7 @@ Acceptance:
 - Public demo runs do not rely on developer-local environment state.
 - Results and screenshots are retained on failure.
 
-### 12. Improve reporting
+### 12. Improve reporting — completed
 
 - Use suite-specific output directories.
 - Add tags and metadata to suites and test cases.
@@ -224,10 +229,10 @@ Acceptance:
 
 ## Verification Checklist
 
-- All suites pass Robot Framework dry-run.
-- Robocop passes or reports only an explicit documented baseline.
-- API suites pass with their public demo endpoint.
-- UI suites pass in headless Chromium mode.
-- No virtual environment or generated report is tracked.
-- README setup commands match the working project configuration.
-- CI publishes reports and failure artifacts.
+- [x] All suites pass Robot Framework dry-run.
+- [x] Robocop passes with no issues.
+- [x] API suites pass with their public demo endpoint.
+- [x] UI suites pass in headless Chromium mode.
+- [x] No virtual environment or generated report is tracked.
+- [x] README setup commands match the working project configuration.
+- [x] CI publishes reports and failure artifacts.

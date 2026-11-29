@@ -5,6 +5,7 @@ Resource         ../../resources/keywords/login_keywords.resource
 Test Setup       Start Browser
 Test Teardown    Stop Browser
 Test Tags         login
+Metadata          Component    Browser UI
 
 
 *** Test Cases ***

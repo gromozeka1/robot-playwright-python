@@ -7,6 +7,7 @@ Variables         ../../variables/api_config.py
 Suite Setup       Create API Session    httpbin    ${AUTH_BASE_URL}
 Suite Teardown    Delete API Session
 Test Tags         api    authentication
+Metadata          Component    Authentication
 
 
 *** Test Cases ***
